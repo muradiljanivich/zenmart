@@ -1,0 +1,480 @@
+/* Zenmart Order Pages Stylesheet (cart.html, checkout.html, received.html) */
+:root {
+    --font: 'Jost', sans-serif;
+    --navy: #041E42;
+    --purple: #443297;
+    --gold: #F5C34B;
+    --muted: #626974;
+    --border: #EAEAEA;
+    --bg-light: #F3F5F6;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    color: var(--navy);
+    background-color: #ffffff;
+}
+
+.order_page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.breadcrumb_frame {
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.breadcrumb_frame .container {
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.breadcrumb_frame a {
+    color: var(--navy);
+}
+
+.order_header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+.order_header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.order_header h1 {
+    margin: 0 0 12px 0;
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.free_shipping_bar {
+    width: 440px;
+    max-width: 100%;
+    margin-top: 6px;
+}
+
+.free_shipping_bar p {
+    font-size: 14px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.shipping_progress_track {
+    width: 100%;
+    height: 6px;
+    background: #eaeaea;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.shipping_progress_fill {
+    width: 75%;
+    height: 100%;
+    background: var(--gold);
+    border-radius: 99px;
+}
+
+/* Cart & Checkout Main Grid */
+.order_main_frame {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.order_main_frame .container {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    align-items: flex-start;
+}
+
+.order_left_col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.order_right_col {
+    width: 390px;
+    flex-shrink: 0;
+}
+
+/* Cart Table */
+.cart_table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.cart_table thead {
+    background: var(--bg-light);
+}
+
+.cart_table th {
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.cart_table td {
+    padding: 20px;
+    border-top: 1px solid var(--border);
+    vertical-align: middle;
+    font-size: 15px;
+}
+
+.cart_product_cell {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cart_product_cell img {
+    width: 74px;
+    height: 74px;
+    object-fit: contain;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px;
+}
+
+.cart_product_meta strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--navy);
+    margin-bottom: 4px;
+}
+
+.cart_product_meta span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.cart_qty_control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 105px;
+    height: 38px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.cart_qty_control button {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    color: var(--navy);
+    cursor: pointer;
+}
+
+.cart_remove_btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.cart_remove_btn img {
+    width: 18px;
+    height: 18px;
+}
+
+.cart_bottom_actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.coupon_box {
+    display: flex;
+    align-items: center;
+    border: 1px dashed var(--muted);
+    border-radius: 6px;
+    padding: 4px 6px 4px 16px;
+    width: 340px;
+    height: 48px;
+    box-sizing: border-box;
+}
+
+.coupon_box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: var(--font);
+    font-size: 14px;
+}
+
+.coupon_box button {
+    border: none;
+    background: transparent;
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    padding: 0 12px;
+}
+
+.btn_continue_shop {
+    height: 48px;
+    padding: 0 24px;
+    border: 1px solid var(--navy);
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.btn_continue_shop:hover {
+    background: var(--navy);
+    color: #ffffff;
+}
+
+/* Summary Card */
+.summary_card {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 28px;
+    background: #ffffff;
+}
+
+.summary_card h3 {
+    margin: 0 0 20px 0;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.summary_row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    font-size: 15px;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.summary_row.total {
+    border-bottom: none;
+    padding-top: 18px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.btn_checkout_gold {
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn_checkout_gold:hover {
+    opacity: 0.9;
+}
+
+/* Checkout Form */
+.checkout_section_title {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--navy);
+    margin: 0 0 20px 0;
+}
+
+.checkout_form_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form_field.full {
+    grid-column: 1 / -1;
+}
+
+.form_field label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.form_field input,
+.form_field select,
+.form_field textarea {
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: var(--font);
+    font-size: 14px;
+    color: var(--navy);
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form_field textarea {
+    height: 110px;
+    padding: 12px 14px;
+    resize: vertical;
+}
+
+.form_field input:focus,
+.form_field select:focus,
+.form_field textarea:focus {
+    border-color: var(--navy);
+}
+
+.payment_methods_box {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payment_option {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.payment_option input {
+    accent-color: var(--purple);
+}
+
+/* Order Received Page */
+.received_wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.received_wrapper .container {
+    flex-direction: column;
+    align-items: center;
+}
+
+.received_hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.received_icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.received_icon img {
+    width: 30px;
+    height: 30px;
+}
+
+.received_hero h1 {
+    margin: 0 0 8px 0;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.received_hero p {
+    font-size: 15px;
+    color: var(--muted);
+}
+
+.received_meta_box {
+    width: 100%;
+    max-width: 960px;
+    border: 1px dashed var(--navy);
+    border-radius: 6px;
+    padding: 24px 36px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.received_meta_item span {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.received_meta_item strong {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.received_details_card {
+    width: 100%;
+    max-width: 960px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+.received_details_card h2 {
+    margin: 0 0 20px 0;
+    font-size: 20px;
+    font-weight: 500;
+}

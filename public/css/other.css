@@ -1,0 +1,368 @@
+/* Zenmart Other Pages Stylesheet (about.html, contact.html, login.html, signup.html) */
+:root {
+    --font: 'Jost', sans-serif;
+    --navy: #041E42;
+    --purple: #443297;
+    --gold: #F5C34B;
+    --muted: #626974;
+    --border: #EAEAEA;
+    --bg-light: #F3F5F6;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    color: var(--navy);
+    background-color: #ffffff;
+}
+
+.other_page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.breadcrumb_frame {
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.breadcrumb_frame .container {
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.breadcrumb_frame a {
+    color: var(--navy);
+}
+
+/* About Page */
+.about_gallery_frame {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+.about_gallery_grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.about_gallery_grid img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.about_story_frame {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.about_story_frame .container {
+    flex-direction: column;
+    max-width: 960px;
+}
+
+.about_story_frame h1 {
+    margin: 0 0 18px 0;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.about_story_frame p {
+    font-size: 16px;
+    line-height: 28px;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.about_stats_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+    padding: 30px;
+    background: var(--bg-light);
+    border-radius: 6px;
+}
+
+.stat_card strong {
+    display: block;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--purple);
+    margin-bottom: 6px;
+}
+
+.stat_card span {
+    font-size: 14px;
+    color: var(--navy);
+}
+
+.about_team_frame {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+}
+
+.about_team_frame .container {
+    flex-direction: column;
+}
+
+.about_team_frame h2 {
+    margin: 0 0 24px 0;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.team_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.team_card {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.team_card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    margin-bottom: 14px;
+}
+
+.team_card strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.team_card span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Contact Page */
+.contact_main_frame {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.contact_main_frame .container {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.contact_info_col {
+    width: 420px;
+    flex-shrink: 0;
+}
+
+.contact_info_col h1 {
+    margin: 0 0 14px 0;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.contact_info_col p {
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.contact_info_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.contact_info_item img {
+    width: 26px;
+    height: 26px;
+    margin-top: 2px;
+}
+
+.contact_info_item strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.contact_info_item span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.contact_form_col {
+    flex: 1;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 34px;
+}
+
+.contact_form_col h2 {
+    margin: 0 0 22px 0;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.form_grid_2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.form_group.full {
+    grid-column: 1 / -1;
+}
+
+.form_group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.form_group input,
+.form_group textarea {
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: var(--font);
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form_group textarea {
+    height: 130px;
+    padding: 12px 14px;
+    resize: vertical;
+}
+
+.form_group input:focus,
+.form_group textarea:focus {
+    border-color: var(--navy);
+}
+
+.btn_gold_submit {
+    height: 48px;
+    padding: 0 32px;
+    border: none;
+    border-radius: 6px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn_gold_submit:hover {
+    opacity: 0.9;
+}
+
+/* Auth Pages (Login & Signup) */
+.auth_wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.auth_card {
+    width: 480px;
+    max-width: 92%;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 40px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(4, 30, 66, 0.05);
+}
+
+.auth_card h1 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.auth_card p.subtitle {
+    margin: 0 0 26px 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.auth_options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.auth_options a {
+    color: var(--purple);
+}
+
+.auth_submit_btn {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 6px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.auth_footer_link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.auth_footer_link a {
+    color: var(--purple);
+    font-weight: 500;
+}
